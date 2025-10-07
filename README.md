@@ -1,5 +1,5 @@
 # Banking System (Java)
-
+[![Java CI with Maven](https://github.com/kubracontractor/BankingSystem/actions/workflows/maven.yml/badge.svg)](https://github.com/kubracontractor/BankingSystem/actions/workflows/maven.yml)
 A secure Banking System implemented in Java using Object-Oriented Programming principles and design patterns (**Singleton**, **Observer**).  
 Includes **JUnit** testing for reliability and exception handling.
 
